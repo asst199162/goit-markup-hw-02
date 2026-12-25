@@ -2,6 +2,7 @@
     background-color: var(--overlay-modal-color);
 }
 .footer-logo{
+    font-family: var(--second-family);
     font-weight:700;
     text-transform: uppercase;
     font-size: 18px;
