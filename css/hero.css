@@ -15,9 +15,11 @@ color: var(--surface-primary-color);
 .hero-button {
 font-weight: 500;
 letter-spacing: 0.04em;
+cursor: pointer;
 color: var(--surface-primary-color);
 background-color: var(--accent-logo-color);
 }
-.hero-button:hover,:focus {
+.hero-button:hover,
+.hero-button::focus {
     background-color: var(--brand-pressed-color);
 }   

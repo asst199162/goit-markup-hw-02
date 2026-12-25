@@ -32,7 +32,8 @@
 }
 .contacts-item {
 }
-.contacts-link:hover,:focus {
+.contacts-link:hover,
+.contacts-link:focus {
     color: var(--brand-pressed-color);
 
 }
