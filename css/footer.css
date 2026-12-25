@@ -2,13 +2,13 @@
     background-color: var(--overlay-modal-color);
 }
 .footer-logo{
-    font-family: var(--background-team-color);
+    font-family: var(--second-family);
     font-weight:700;
     text-transform: uppercase;
     font-size: 18px;
     line-height: 1.33333;
     letter-spacing: 0.03em;
-    color: var(--surface-primary-color);
+    color: var(--background-team-color);
 }
 .footer-description {
     color: var(--background-team-color);
