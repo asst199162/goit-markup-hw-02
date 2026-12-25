@@ -14,10 +14,15 @@
     color: var(--accent-logo-color);
 }
 .nav {
+    font-weight: 500;
+    color: var(--background-hero-color);
 }
 .nav-list {
 }
 .nav-item {
+}
+.nav-item-link:hover,:focus {
+    color: var(--brand-pressed-color);
 }
 .contacts {
 }
@@ -27,5 +32,7 @@
 }
 .contacts-item {
 }
-.contacts-link {
+.contacts-link:hover,:focus {
+    color: var(--brand-pressed-color);
+
 }

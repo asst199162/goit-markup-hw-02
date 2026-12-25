@@ -11,6 +11,7 @@ color: var(--logo-color);
 .team-list {
 }
 .team-item {
+    background-color: var(--surface-primary-color);
 }
 .team-image {
 }
@@ -19,7 +20,9 @@ font-weight: 500;
 font-size: 20px;
 line-height: 1.2;
 letter-spacing: 0.02em;
+text-align: center;
 color: var(--background-hero-color);
 }
 .team-position {
+    text-align: center;
 }

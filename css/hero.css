@@ -9,9 +9,15 @@ letter-spacing: 0.02em;
 text-align: center;
 color: var(--surface-primary-color);
 }
+.hero-title-line{
+    display: block;
+}
 .hero-button {
 font-weight: 500;
 letter-spacing: 0.04em;
 color: var(--surface-primary-color);
 background-color: var(--accent-logo-color);
 }
+.hero-button:hover,:focus {
+    background-color: var(--brand-pressed-color);
+}   
