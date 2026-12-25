@@ -1,6 +1,38 @@
+:root{
+--accent-logo-color:#4D5AE5;
+--brand-pressed-color:#404BBF;
+--text-primary-color:#434455;
+--text-secondary-color:#8E8F99;
+--background-hero-color:#2E2F42;
+--surface-primary-color:#FFFFFF;
+--background-team-color:#F4F4FD;
+--logo-color:#2E2F42;
+--surface-modal-color:#FCFCFC;
+--overlay-modal-color:#2E2F42;
+--accent-subtle-color:#E7E9FC;
+--success-color:#31D0AA;
+--font-family: "Roboto", sans-serif;
+--second-family: "Raleway", sans-serif;
+}
+
+
 body {
-  font-family: "Roboto", sans-serif;
+  font-family: var(--font-family);
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
+  color: var(--text-primary-color);
+  letter-spacing: 0.02em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+  list-style: none;
 }

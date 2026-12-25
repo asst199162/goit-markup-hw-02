@@ -1,8 +1,14 @@
 .footer {
+    background-color: var(--overlay-modal-color);
 }
-.logo {
-}
-.logo-accent {
+.footer-logo{
+    font-weight:700;
+    text-transform: uppercase;
+    font-size: 18px;
+    line-height: 1.33333;
+    letter-spacing: 0.03em;
+    color: var(--surface-primary-color);
 }
 .footer-description {
+    color: var(--background-team-color);
 }

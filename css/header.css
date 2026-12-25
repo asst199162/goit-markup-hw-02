@@ -1,8 +1,17 @@
 .header {
 }
 .logo {
+    font-family: var(--second-family);
+    font-weight:700;
+    text-transform: uppercase;
+    font-size: 18px;
+    line-height: 1.33333;
+    letter-spacing: 0.03em;
+    color: var(--logo-color);
+
 }
 .logo-accent {
+    color: var(--accent-logo-color);
 }
 .nav {
 }
@@ -13,6 +22,8 @@
 .contacts {
 }
 .contacts-title {
+}
+.contacts-list {
 }
 .contacts-item {
 }
